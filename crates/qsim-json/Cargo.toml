@@ -1,0 +1,12 @@
+[package]
+name = "qsim-json"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "JSON-форматы ввода/вывода: совместимость с Qbits_list.json (v1)"
+
+[dependencies]
+qsim-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true

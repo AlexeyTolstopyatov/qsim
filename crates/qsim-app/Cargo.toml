@@ -1,0 +1,14 @@
+[package]
+name = "qsim-app"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "Форматы, ПП, контракт считающего модуля. База интерфейса командной строки и сервера"
+
+[dependencies]
+qsim-core.workspace = true
+qsim-roqoqo.workspace = true
+qsim-svex.workspace = true
+qsim-json.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true

@@ -1,0 +1,23 @@
+[package]
+name = "qsim-web"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "Веб-клиент QTlab: перенос Django-приложения (auth, проекты, файлы, шаблоны) на axum"
+
+[[bin]]
+name = "qsim-web"
+path = "src/main.rs"
+
+[dependencies]
+axum = { workspace = true, features = ["multipart"] }
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+rand.workspace = true
+tower-http = { workspace = true, features = ["fs"] }
+minijinja.workspace = true
+argon2.workspace = true
+# Для `argon2::password_hash::rand_core::OsRng` (генерация солей) нужен getrandom
+rand_core = { version = "0.6", features = ["getrandom"] }
+

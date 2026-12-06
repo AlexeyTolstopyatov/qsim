@@ -1,0 +1,14 @@
+[package]
+name = "qsim-roqoqo"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "Реализация движка на roqoqo/roqoqo-qiskit-devices для сервера"
+
+[dependencies]
+roqoqo.workspace = true
+# roqoqo_qiskit_devices.workspace = true
+roqoqo-quest.workspace = true
+qsim-core.workspace = true
+qsim-json.workspace = true
+num-complex.workspace = true

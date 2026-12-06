@@ -1,0 +1,14 @@
+/target
+/qiskit
+/.cargo
+/data
+/qsim-web # Не утверждено, будет позже
+/qsim-json/docs # Не утверждено
+
+*.env
+
+build_out.txt
+build_err.txt
+cli_out.txt
+test_out.txt
+test_err.txt

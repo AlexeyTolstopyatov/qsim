@@ -1,0 +1,57 @@
+#
+# Workspace settings declares which submodules are included into build  
+# and which external resources are used. Each crate manifest are uses .workspace call
+# for external resources to include them. 
+#
+# cargo build -p qsim-qiskit
+# @creator: coffeelake/atvlg, ...
+#
+[workspace]
+resolver = "3"
+members = [
+    "crates/qsim-core",
+    "crates/qsim-svex",
+    "crates/qsim-json",
+    "crates/qsim-app",
+    "crates/qsim-cli",
+    "crates/qsim-web",
+    "crates/qsim-roqoqo",
+]
+default-members = [
+    "crates/qsim-core",
+    "crates/qsim-svex",
+    "crates/qsim-json",
+    "crates/qsim-app",
+    "crates/qsim-cli",
+    "crates/qsim-web",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.89.0"
+
+[workspace.dependencies]
+
+qsim-core = { path = "crates/qsim-core" }
+qsim-svex = { path = "crates/qsim-svex" }
+qsim-json = { path = "crates/qsim-json" }
+qsim-app = { path = "crates/qsim-app" }
+qsim-roqoqo = { path = "crates/qsim-roqoqo" }
+
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+num-complex = "0.4"
+rand = "0.9"
+clap = { version = "4", features = ["derive"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net"] }
+axum = "0.8"
+roqoqo = { version = "1.19.0", features = ["unstable_qoqo_devices"] }
+roqoqo-quest = "0.18.0"
+
+tower-http = "0.6"
+minijinja = { version = "3", features = ["serde"] }
+argon2 = "0.5"
+# ломает зависимости нахер
+# roqoqo_qiskit_devices = "0.10.1". Но надо бы

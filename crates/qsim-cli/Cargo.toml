@@ -1,0 +1,14 @@
+[package]
+name = "qsim-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "Интерфейс командной строки для квантовых схем v1"
+
+[[bin]]
+name = "qsim"
+path = "src/main.rs"
+
+[dependencies]
+qsim-app.workspace = true
+clap.workspace = true

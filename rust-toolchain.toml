@@ -1,0 +1,4 @@
+[toolchain]
+channel = "1.89"
+profile = "default"
+components = ["rust-src", "rustc", "rust-docs", "rust-analyzer", "rust-std", "rust-analysis"]

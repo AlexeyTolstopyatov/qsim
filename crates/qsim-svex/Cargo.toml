@@ -1,0 +1,11 @@
+[package]
+name = "qsim-svex"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+description = "Statevector-движок симулятора и собственная реализация без qiskit в рантайме"
+
+[dependencies]
+qsim-core.workspace = true
+num-complex.workspace = true
+rand.workspace = true
