@@ -5,8 +5,10 @@
 //! This submodule presents new formats support
 //!  - v1
 //!  - v2 (reformat and extension of v1)
+//!  - LEAF bindings (see https://github.com/AlexeyTolstopyatov/leaf)
 //!  - QASM 2 
 //!  - QASM 3 
+//!  - Q#
 //!
 pub mod v1;
 

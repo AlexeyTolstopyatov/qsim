@@ -2,8 +2,8 @@
 /qiskit
 /.cargo
 /data
-/qsim-web # Не утверждено, будет позже
-/qsim-json/docs # Не утверждено
+/crates/qsim-web # Не утверждено, будет позже
+/crates/qsim-json/docs # Не утверждено
 
 *.env
 
